@@ -15,7 +15,12 @@ export default function CartItem({ item }: { item: CartLine }) {
           <Image width={64} height={64} src={images[0]} alt={name} />
         )}
         <span>
-          <Link href={`/products/${slug}`}>{name}</Link>
+          <Link
+            href={`/products/${slug}`}
+            className="text-primary hover:underline"
+          >
+            {name}
+          </Link>
           <br />
           {formatCurrency(price)} each
         </span>
