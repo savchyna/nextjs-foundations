@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --color-ink: #141414;
+  --color-muted: #565656;
+  --color-line: #ddd;
+  --color-surface: #f6f6f6;
+  --container-store: 1180px;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-ink;
+    line-height: normal;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-bold;
+  }
+
+  h1 {
+    @apply text-4xl leading-none md:text-5xl;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl;
+  }
+
+  h3 {
+    @apply text-base md:text-lg;
+  }
+}

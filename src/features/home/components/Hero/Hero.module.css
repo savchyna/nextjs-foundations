@@ -1,0 +1,14 @@
+.prism {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    repeating-linear-gradient(118deg, #fff0 0 16px, #ffffff38 17px, #0002 20px),
+    linear-gradient(145deg, #101015 38%, #6442fb 60%, #78eaff 78%, #fff 91%);
+  clip-path: polygon(71% 4%, 100% 100%, 42% 100%);
+}
+@media (width < 48rem) {
+  .prism {
+    inset: 35% -25% 0 12%;
+  }
+}
